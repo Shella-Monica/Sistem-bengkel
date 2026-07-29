@@ -6,7 +6,8 @@ Aplikasi ini digunakan untuk mengelola operasional bengkel seperti transaksi, st
 ## Fitur
 - Transaksi kasir
 - Manajemen stok barang
-- Laporan periode
+- Manajemen jasa
+- Laporan transaksi
 - Manajemen user
 
 ## Tech Stack
